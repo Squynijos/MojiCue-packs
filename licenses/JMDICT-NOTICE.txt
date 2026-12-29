@@ -1,0 +1,26 @@
+JMdict / JMdict French dictionary data
+======================================
+
+Source: JMdict, edited by Jim Breen and the Electronic Dictionary Research and Development Group
+(EDRDG), https://www.edrdg.org/jmdict/j_jmdict.html
+
+Distribution source: jmdict-simplified release 3.6.2+20261221203755
+https://github.com/scriptin/jmdict-simplified
+
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes made for MojiCue:
+- The JMdict English (common and full) and French releases were reduced to compact JSON extracts
+  containing entry ids, written forms, readings, parts of speech, English glosses and French glosses.
+- The compact dictionary pack contains the union of common English entries, French-translated
+  entries, and entries sharing a written or reading form with a common entry (for homograph
+  coverage). The complete dictionary pack contains all entries with a kana reading.
+- Metadata not displayed by MojiCue (JLPT, frequency, pitch accent, examples, cross-references,
+  etc.) was removed.
+- The extracts are redistributed under the same CC BY-SA 4.0 license. The generated dictionary
+  pack files (`dict-compact-1.0.0.pack.json`, `dict-full-1.0.0.pack.json`), local `ling/jmdict.json`,
+  and the expression catalogue are derivatives of JMdict and carry this attribution.
+
+The original JMdict data is provided under CC BY-SA 4.0; this notice does not imply endorsement by
+EDRDG or the JMdict editors.
