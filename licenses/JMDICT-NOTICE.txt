@@ -11,15 +11,15 @@ License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0/
 
 Changes made for MojiCue:
-- The JMdict English (common and full) and French releases were reduced to compact JSON extracts
-  containing entry ids, written forms, readings, parts of speech, English glosses and French glosses.
-- The compact dictionary pack contains the union of common English entries, French-translated
-  entries, and entries sharing a written or reading form with a common entry (for homograph
-  coverage). The complete dictionary pack contains all entries with a kana reading.
+- The JMdict English (common and full) and French releases were reduced to a compact JSON extract
+  containing entry ids, written forms, readings, entry-level and per-form common markers, parts
+  of speech, English glosses and French glosses.
+- The complete bilingual dictionary pack contains all entries with a kana reading (219,544
+  entries), including uncommon words and per-form common markers from the source release.
 - Metadata not displayed by MojiCue (JLPT, frequency, pitch accent, examples, cross-references,
-  etc.) was removed.
-- The extracts are redistributed under the same CC BY-SA 4.0 license. The generated dictionary
-  pack files (`dict-compact-1.0.0.pack.json`, `dict-full-1.0.0.pack.json`), local `ling/jmdict.json`,
+  etc.) was removed; no new frequency/ranking metadata is added.
+- The extract is redistributed under the same CC BY-SA 4.0 license. The generated dictionary
+  pack file (`dict-full-1.1.0.pack.json`), local `ling/jmdict.json`,
   and the expression catalogue are derivatives of JMdict and carry this attribution.
 
 The original JMdict data is provided under CC BY-SA 4.0; this notice does not imply endorsement by
